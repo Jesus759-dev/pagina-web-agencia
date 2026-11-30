@@ -461,7 +461,9 @@ export function buildMondayMetadata(lang: Locale) {
   const d = getMonday(lang);
   const path = `${lang === "en" ? "/en" : ""}/alternativa-a-monday`;
   return {
-    title: d.metaTitle,
+    // `absolute` evita que el layout añada " | Neurovia Systems" otra vez
+    // (el metaTitle ya lo incluye). Sin esto saldría duplicado en la pestaña.
+    title: { absolute: d.metaTitle },
     description: d.metaDescription,
     keywords: [d.keyword],
     alternates: {

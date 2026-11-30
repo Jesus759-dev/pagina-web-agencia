@@ -386,3 +386,12 @@ button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .expo-shine { animation: none; opacity: 0; }
 }
+
+/* Impresión limpia del reporte del diagnóstico (window.print() → PDF). Sin librerías. */
+@media print {
+  @page { margin: 14mm; }
+  body { background: #fff !important; }
+  .no-print, .diag-actions { display: none !important; }
+  .diag-root main { padding-top: 0 !important; }
+  a { color: inherit !important; text-decoration: none !important; }
+}

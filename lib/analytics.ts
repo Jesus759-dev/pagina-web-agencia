@@ -13,7 +13,7 @@
 
 import { trackingEnabled, warnTrackingOff } from "@/lib/tracking-consent";
 
-export type LeadSource = "form" | "chatbot";
+export type LeadSource = "form" | "chatbot" | "diagnostico";
 
 /** Ningún evento sale fuera de neuroviasystems.com.mx (localhost, previews…). */
 function allowed(): boolean {
@@ -113,6 +113,11 @@ export function trackExpo(name: "expo_banner_click" | "expo_page_view" | "expo_d
 /** Uso de la calculadora de ahorro (landing monday). Evento SECUNDARIO, no conversión. */
 export function trackCalculator(): void {
   gtag("event", "calculator_use");
+}
+
+/** Eventos del diagnóstico (SECUNDARIOS, no conversión). El unlock dispara el lead aparte. */
+export function trackDiagnostico(name: "diagnostico_start" | "diagnostico_complete" | "diagnostico_unlock"): void {
+  gtag("event", name);
 }
 
 /** Meta Pixel PageView — usado por el listener de rutas (navegación SPA). */
