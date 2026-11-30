@@ -44,6 +44,12 @@ export interface DiagContent {
   planTitle: string;
   planIntro: string;
   oneTimeLabel: string;
+  twoWaysTitle: string;
+  subLabel: string;
+  subNote: string;
+  ownLabel: string;
+  ownNote: string;
+  recommendedBadge: string;
   savingsTitle: string;
   savingsText: (perMonth: string) => string;
   savingsFormula: string;
@@ -199,6 +205,12 @@ const es: DiagContent = {
   planTitle: "Plan recomendado",
   planIntro: "Según tus módulos, el plan que mejor te queda es:",
   oneTimeLabel: "O en pago único desde",
+  twoWaysTitle: "Dos formas de tenerlo",
+  subLabel: "Suscripción mensual",
+  subNote: "Hospedaje, respaldos, soporte y mejoras incluidos. Precio fijo, usuarios ilimitados.",
+  ownLabel: "Desarrollo a la medida · pago único",
+  ownNote: "El sistema es de tu empresa, con tu base de datos. Mantenimiento opcional. El precio final se define según tus módulos.",
+  recommendedBadge: "Recomendado para ti",
   savingsTitle: "Ahorro estimado",
   savingsText: (perMonth) => `Alrededor de ${perMonth} al mes en tiempo recuperado.`,
   savingsFormula: "Estimado con un costo de $90 por hora y 60% de reducción en capturas.",
@@ -335,6 +347,12 @@ const en: DiagContent = {
   planTitle: "Recommended plan",
   planIntro: "Based on your modules, the plan that fits you best is:",
   oneTimeLabel: "Or as a one-time payment from",
+  twoWaysTitle: "Two ways to have it",
+  subLabel: "Monthly subscription",
+  subNote: "Hosting, backups, support and improvements included. Flat price, unlimited users.",
+  ownLabel: "Custom development · one-time",
+  ownNote: "The system belongs to your company, with your database. Optional maintenance. The final price depends on your modules.",
+  recommendedBadge: "Recommended for you",
   savingsTitle: "Estimated savings",
   savingsText: (perMonth) => `About ${perMonth} per month in recovered time.`,
   savingsFormula: "Estimated at $90 per hour and a 60% reduction in data entry.",

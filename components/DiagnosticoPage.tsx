@@ -299,15 +299,32 @@ function LockedContent({ lang, c, r, base, planName }: { lang: Locale; c: Return
   const tier = getTier(r.plan, lang);
   return (
     <div className="flex flex-col gap-5">
-      <div className="rounded-2xl border-2 bg-white p-6 sm:p-8" style={{ borderColor: "var(--accent)" }}>
-        <h2 className="m-0 font-heading text-[20px] font-semibold text-ink">{c.planTitle}</h2>
+      <div>
+        <h2 className="m-0 font-heading text-[22px] font-bold tracking-[-0.02em] text-ink">{c.twoWaysTitle}</h2>
         <p className="mt-2 text-[15px] text-muted">{c.planIntro}</p>
-        <p className="mt-3 font-heading text-ink">
-          <span className="text-[16px] font-semibold" style={{ color: "var(--accent)" }}>{planName} · </span>
-          <span className="text-[30px] font-bold">{tier.price}</span>
-          <span className="text-[14px] font-normal text-faint"> {tier.priceSuffix}</span>
-        </p>
-        <p className="mt-1 text-[14px] text-faint">{c.oneTimeLabel} {formatMXN(r.oneTimeMXN)} MXN + IVA</p>
+        <div className="mt-5 grid grid-cols-1 gap-5 md:grid-cols-2">
+          {/* Opción 1: Suscripción (recomendada según el diagnóstico) */}
+          <div className="relative rounded-2xl border-2 bg-white p-6" style={{ borderColor: "var(--accent)" }}>
+            <div className="absolute -top-3 left-5 rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.08em] text-white" style={{ background: "var(--accent)" }}>{c.recommendedBadge}</div>
+            <div className="font-code text-[12px] uppercase tracking-[0.12em]" style={{ color: "var(--accent)" }}>{c.subLabel}</div>
+            <p className="mt-2 font-heading text-ink">
+              <span className="text-[15px] font-semibold">{planName} · </span>
+              <span className="text-[30px] font-bold">{tier.price}</span>
+              <span className="text-[14px] font-normal text-faint"> {tier.priceSuffix}</span>
+            </p>
+            <p className="mt-2 text-[13.5px] leading-[1.5] text-muted">{c.subNote}</p>
+          </div>
+          {/* Opción 2: Desarrollo a la medida (pago único) */}
+          <div className="rounded-2xl border border-line bg-white p-6">
+            <div className="font-code text-[12px] uppercase tracking-[0.12em]" style={{ color: "var(--accent)" }}>{c.ownLabel}</div>
+            <p className="mt-2 font-heading text-ink">
+              <span className="text-[14px] font-normal text-faint">{lang === "en" ? "from " : "desde "}</span>
+              <span className="text-[30px] font-bold">{formatMXN(r.oneTimeMXN)}</span>
+              <span className="text-[14px] font-normal text-faint"> MXN + IVA</span>
+            </p>
+            <p className="mt-2 text-[13.5px] leading-[1.5] text-muted">{c.ownNote}</p>
+          </div>
+        </div>
       </div>
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div className="rounded-2xl border border-line bg-white p-6">
