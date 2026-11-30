@@ -34,6 +34,7 @@ export default function Footer({ lang = "es" }: { lang?: Locale }) {
     { href: "/sistema-punto-de-venta-villahermosa", label: lang === "en" ? "Point of sale" : "Punto de venta" },
     { href: "/sistemas", label: lang === "en" ? "Systems catalog" : "Catálogo de sistemas" },
     { href: "/alternativa-a-monday", label: lang === "en" ? "monday.com alternative" : "Alternativa a monday.com" },
+    { href: "/migracion", label: lang === "en" ? "Migrate from Aspel / CONTPAQi" : "Migración desde Aspel / CONTPAQi" },
     { href: `${base}/casos-de-exito`, label: t.footer.cases, absolute: true },
     // Las guías existen solo en español: desde /en también apuntan a /guias.
     { href: "/guias", label: lang === "en" ? "Guides (ES)" : "Guías", absolute: true },

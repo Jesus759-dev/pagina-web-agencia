@@ -71,6 +71,13 @@ export default function Hero({ lang = "es" }: { lang?: Locale }) {
               {t.ctaPrimary}
             </WaLink>
             <a
+              href={lang === "en" ? "/en/diagnostico" : "/diagnostico"}
+              className="inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 text-[15px] font-semibold text-white no-underline"
+              style={{ background: "var(--accent)" }}
+            >
+              {lang === "en" ? "Free assessment (3 min)" : "Diagnóstico gratis en 3 min"} <span className="arr">→</span>
+            </a>
+            <a
               href="/agenda"
               className="cta-outline inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 text-[15px] font-semibold no-underline"
             >

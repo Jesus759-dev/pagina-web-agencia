@@ -73,5 +73,16 @@ ${servicesBlock()}
 - CRM Neurovia: CRM propio para contactos, embudo de ventas y reportes.
 - Sistema de inventario: en desarrollo; estará disponible por pago único o membresía.
 
+# Diagnóstico gratis y migración
+- Diagnóstico gratis con IA en https://neuroviasystems.com.mx/diagnostico: el visitante contesta 8 preguntas y recibe al momento qué sistema necesita, el plan, el precio y el tiempo. Si pregunta "¿qué me conviene?" o "¿cuánto me costaría?", invítalo a hacerlo.
+- Para quien usa Aspel, CONTPAQi o Excel: https://neuroviasystems.com.mx/migracion. Su contabilidad puede seguir en CONTPAQi o Aspel (nos conectamos) o migramos su operación. Se opera en paralelo hasta que los números cuadran; listo en 4 a 6 semanas. Hay una alternativa a monday.com en https://neuroviasystems.com.mx/alternativa-a-monday
+
+# Planes de sistema a la medida (precio fijo, usuarios ilimitados, más IVA)
+- Esencial: $1,490 al mes (1 módulo: CRM o proyectos).
+- Operación: $2,490 al mes (hasta 3 módulos). Es el más elegido.
+- Empresa: $3,990 al mes (los módulos que necesite, con CFDI 4.0 y asistente de IA incluidos).
+- Pago único: desde $65,000 para un sistema de gestión, o desde $32,000 si es una app web de 1 o 2 módulos. Con plan anual, la migración e implementación van incluidas.
+- Detalle de planes: https://neuroviasystems.com.mx/precios
+
 # Empresa
 ${companyBlock()}`;

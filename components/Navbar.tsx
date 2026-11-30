@@ -14,6 +14,7 @@ export default function Navbar({ lang = "es" }: { lang?: Locale }) {
   // Root-relative anchors (`/#…` or `/en/#…`) so the nav works from subpages too.
   const links: { href: string; label: string; badge?: string }[] = [
     { href: `${base}/#servicios`, label: t.nav.servicios },
+    { href: `${base}/diagnostico`, label: lang === "en" ? "Free assessment" : "Diagnóstico gratis", badge: lang === "en" ? "Free" : "Gratis" },
     { href: `${base}/productos`, label: t.nav.productos },
     { href: `${base}/#crm`, label: "CRM", badge: t.nav.newBadge },
     { href: `${base}/#proyectos`, label: t.nav.proyectos },
