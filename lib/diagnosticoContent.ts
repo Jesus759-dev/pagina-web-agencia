@@ -1,6 +1,6 @@
 import type { Locale } from "@/lib/i18n";
 import type { Area, DiagAnswers, DiagResult } from "@/lib/diagnostico";
-import { formatMXN } from "@/lib/pricing";
+import { formatMXN, ONE_TIME_APP_MXN, ONE_TIME_GESTION_MXN } from "@/lib/pricing";
 
 /**
  * Copy bilingüe de /diagnostico: preguntas, opciones, reporte, formulario de
@@ -49,6 +49,7 @@ export interface DiagContent {
   subNote: string;
   ownLabel: string;
   ownNote: string;
+  ownRange: string;
   recommendedBadge: string;
   savingsTitle: string;
   savingsText: (perMonth: string) => string;
@@ -210,6 +211,7 @@ const es: DiagContent = {
   subNote: "Hospedaje, respaldos, soporte y mejoras incluidos. Precio fijo, usuarios ilimitados.",
   ownLabel: "Desarrollo a la medida · pago único",
   ownNote: "El sistema es de tu empresa, con tu base de datos. Mantenimiento opcional. El precio final se define según tus módulos.",
+  ownRange: `desde ${formatMXN(ONE_TIME_APP_MXN)} para una app web · desde ${formatMXN(ONE_TIME_GESTION_MXN)} para un sistema de gestión`,
   recommendedBadge: "Recomendado para ti",
   savingsTitle: "Ahorro estimado",
   savingsText: (perMonth) => `Alrededor de ${perMonth} al mes en tiempo recuperado.`,
@@ -352,6 +354,7 @@ const en: DiagContent = {
   subNote: "Hosting, backups, support and improvements included. Flat price, unlimited users.",
   ownLabel: "Custom development · one-time",
   ownNote: "The system belongs to your company, with your database. Optional maintenance. The final price depends on your modules.",
+  ownRange: `from ${formatMXN(ONE_TIME_APP_MXN)} for a web app · from ${formatMXN(ONE_TIME_GESTION_MXN)} for a management system`,
   recommendedBadge: "Recommended for you",
   savingsTitle: "Estimated savings",
   savingsText: (perMonth) => `About ${perMonth} per month in recovered time.`,

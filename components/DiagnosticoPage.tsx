@@ -322,6 +322,7 @@ function LockedContent({ lang, c, r, base, planName }: { lang: Locale; c: Return
               <span className="text-[30px] font-bold">{formatMXN(r.oneTimeMXN)}</span>
               <span className="text-[14px] font-normal text-faint"> MXN + IVA</span>
             </p>
+            <p className="mt-1.5 text-[13px] font-medium text-ink-2">{c.ownRange}</p>
             <p className="mt-2 text-[13.5px] leading-[1.5] text-muted">{c.ownNote}</p>
           </div>
         </div>
