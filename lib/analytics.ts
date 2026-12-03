@@ -13,7 +13,7 @@
 
 import { trackingEnabled, warnTrackingOff } from "@/lib/tracking-consent";
 
-export type LeadSource = "form" | "chatbot" | "diagnostico";
+export type LeadSource = "form" | "chatbot" | "diagnostico" | "checador_preventa";
 
 /** Ningún evento sale fuera de neuroviasystems.com.mx (localhost, previews…). */
 function allowed(): boolean {

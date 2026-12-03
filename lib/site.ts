@@ -88,7 +88,7 @@ export const CALENDLY_URL = process.env.NEXT_PUBLIC_CALENDLY_URL ?? "";
  * Where a WhatsApp CTA lives. The prefilled message depends on it so the
  * visitor never lands on an empty chat box.
  */
-export type WaContext = "general" | "float" | "pos" | "custom" | "inventario" | "agenda" | "expo" | "monday" | "diagnostico" | "migracion";
+export type WaContext = "general" | "float" | "pos" | "custom" | "inventario" | "agenda" | "expo" | "monday" | "diagnostico" | "migracion" | "checador";
 
 export const WA_MESSAGES: Record<Locale, Record<WaContext, string>> = {
   es: {
@@ -102,6 +102,7 @@ export const WA_MESSAGES: Record<Locale, Record<WaContext, string>> = {
     monday: "Hola, uso monday.com y quiero saber cuánto costaría pasarme a un sistema propio.",
     diagnostico: "Hola, hice el diagnóstico en su sitio y quiero platicar el plan que me salió.",
     migracion: "Hola, quiero migrar de Aspel, CONTPAQi o Excel a un sistema a la medida. ¿Me pueden dar informes?",
+    checador: "Hola, quiero apartar el precio fundador del checador 2027 para mi empresa.",
   },
   en: {
     general: "Hi, I'd like a quote for a system for my business. Can you send me details?",
@@ -114,6 +115,7 @@ export const WA_MESSAGES: Record<Locale, Record<WaContext, string>> = {
     monday: "Hi, I use monday.com and I'd like to know how much it would cost to move to my own system.",
     diagnostico: "Hi, I did the assessment on your site and I'd like to talk through the plan I got.",
     migracion: "Hi, I want to migrate from Aspel, CONTPAQi or Excel to a custom system. Can you send me details?",
+    checador: "Hi, I'd like to reserve the founder price of the 2027 time clock for my company.",
   },
 };
 

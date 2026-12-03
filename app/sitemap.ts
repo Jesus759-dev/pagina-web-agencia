@@ -225,6 +225,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: { es: `${BASE}/migracion`, en: `${BASE}/en/migracion` } },
     },
     {
+      url: `${BASE}/checador-obligatorio-2027`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.8,
+      alternates: { languages: { es: `${BASE}/checador-obligatorio-2027`, en: `${BASE}/en/checador-obligatorio-2027` } },
+    },
+    {
+      url: `${BASE}/en/checador-obligatorio-2027`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.6,
+      alternates: { languages: { es: `${BASE}/checador-obligatorio-2027`, en: `${BASE}/en/checador-obligatorio-2027` } },
+    },
+    {
       url: `${BASE}/casos-de-exito`,
       lastModified: now,
       changeFrequency: "monthly",

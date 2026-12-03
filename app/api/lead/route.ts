@@ -14,7 +14,7 @@ import { conversionContextFrom } from "@/lib/openaiConversions";
 
 const NAME_RE = /^[\p{L}\p{M}\s'.-]{2,120}$/u;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const NEEDS = ["sistema", "punto-de-venta", "crm", "automatizacion", "pagina-web", "otro"] as const;
+const NEEDS = ["sistema", "punto-de-venta", "crm", "automatizacion", "pagina-web", "checador", "otro"] as const;
 
 /** 5 envíos por IP cada 10 minutos: suficiente para una persona, molesto para un bot. */
 const WINDOW_MS = 10 * 60 * 1000;

@@ -48,6 +48,7 @@ export default function Footer({ lang = "es" }: { lang?: Locale }) {
     { href: "/productos/software-para-veterinarias", label: "Huella" },
     { href: "/productos/sistema-de-gestion-integral", label: "Núcleo SGI" },
     { href: "/productos/software-de-inventario", label: lang === "en" ? "Inventory System" : "Sistema de Inventario" },
+    { href: "/checador-obligatorio-2027", label: t.checador.footerLabel },
   ];
 
   // Ciudades con página propia (SEO local). El orden es el de cercanía real.

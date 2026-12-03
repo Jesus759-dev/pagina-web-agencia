@@ -72,6 +72,7 @@ ${servicesBlock()}
 - Núcleo SGI: sistema de gestión integral y cumplimiento para contratistas del sector petrolero. Se cotiza por proyecto.
 - CRM Neurovia: CRM propio para contactos, embudo de ventas y reportes.
 - Sistema de inventario: en desarrollo; estará disponible por pago único o membresía.
+- Checador digital 2027 (registro electrónico de jornada laboral): EN PREVENTA, todavía no existe ni está disponible; lanzamiento el 15 de diciembre de 2026. Cada trabajador checará desde su celular con GPS y habrá reporte para la autoridad. Precio fundador: $29 por empleado al mes más IVA, congelado 12 meses (después del lanzamiento, $35); alta y capacitación gratis; prueba de 14 días al lanzar. Se aparta sin pagar en https://neuroviasystems.com.mx/checador-obligatorio-2027. Contexto legal: el artículo 132, fracción XXXIV de la LFT pide el registro electrónico desde el 1 de enero de 2027; la STPS aún no publica lineamientos. Nunca digas que ya funciona, que garantiza el cumplimiento ni que está aprobado por la STPS.
 
 # Diagnóstico gratis y migración
 - Diagnóstico gratis con IA en https://neuroviasystems.com.mx/diagnostico: el visitante contesta 8 preguntas y recibe al momento qué sistema necesita, el plan, el precio y el tiempo. Si pregunta "¿qué me conviene?" o "¿cuánto me costaría?", invítalo a hacerlo.

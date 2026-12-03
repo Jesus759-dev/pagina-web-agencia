@@ -182,6 +182,8 @@ export function getMigracion(lang: Locale): MigData {
 }
 
 const SITE_URL = "https://neuroviasystems.com.mx";
+/** La misma imagen social que las páginas de servicio (lib/serviceContent.ts). */
+const OG_IMAGE = `${SITE_URL}/images/og-robotic-hand.jpg`;
 
 export function buildMigracionMetadata(lang: Locale) {
   const d = getMigracion(lang);
@@ -194,7 +196,8 @@ export function buildMigracionMetadata(lang: Locale) {
       canonical: path,
       languages: { "es-MX": `${SITE_URL}/migracion`, "en-US": `${SITE_URL}/en/migracion`, "x-default": `${SITE_URL}/migracion` },
     },
-    openGraph: { title: d.metaTitle, description: d.metaDescription, url: `${SITE_URL}${path}`, siteName: "Neurovia Systems", locale: lang === "en" ? "en_US" : "es_MX", type: "website" as const },
+    openGraph: { title: d.metaTitle, description: d.metaDescription, url: `${SITE_URL}${path}`, siteName: "Neurovia Systems", locale: lang === "en" ? "en_US" : "es_MX", type: "website" as const, images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: d.h1, type: "image/jpeg" }] },
+    twitter: { card: "summary_large_image" as const, title: d.metaTitle, description: d.metaDescription, images: [OG_IMAGE] },
   };
 }
 

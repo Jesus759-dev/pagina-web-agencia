@@ -48,6 +48,7 @@ const NEED_LABEL: Record<string, string> = {
   crm: "CRM",
   automatizacion: "Automatización con IA",
   "pagina-web": "Página web",
+  checador: "Checador 2027 (preventa)",
   otro: "Otro",
 };
 
